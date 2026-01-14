@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Tushar Gallery",
+  "description": "Self Created Gallery App",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
